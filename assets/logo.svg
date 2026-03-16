@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1923"/>
+      <stop offset="100%" stop-color="#1a2d42"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="64" ry="64" fill="url(#bg)"/>
+  <g opacity="0.12">
+    <line x1="80" y1="128" x2="432" y2="128" stroke="#4fc3f7" stroke-width="1"/>
+    <line x1="80" y1="192" x2="432" y2="192" stroke="#4fc3f7" stroke-width="1"/>
+    <line x1="80" y1="256" x2="432" y2="256" stroke="#4fc3f7" stroke-width="1"/>
+    <line x1="80" y1="320" x2="432" y2="320" stroke="#4fc3f7" stroke-width="1"/>
+    <line x1="80" y1="384" x2="432" y2="384" stroke="#4fc3f7" stroke-width="1"/>
+    <line x1="128" y1="80" x2="128" y2="432" stroke="#4fc3f7" stroke-width="1"/>
+    <line x1="192" y1="80" x2="192" y2="432" stroke="#4fc3f7" stroke-width="1"/>
+    <line x1="256" y1="80" x2="256" y2="432" stroke="#4fc3f7" stroke-width="1"/>
+    <line x1="320" y1="80" x2="320" y2="432" stroke="#4fc3f7" stroke-width="1"/>
+    <line x1="384" y1="80" x2="384" y2="432" stroke="#4fc3f7" stroke-width="1"/>
+  </g>
+  <g opacity="0.15">
+    <circle cx="128" cy="128" r="3" fill="#4fc3f7"/>
+    <circle cx="192" cy="192" r="3" fill="#4fc3f7"/>
+    <circle cx="320" cy="192" r="3" fill="#4fc3f7"/>
+    <circle cx="384" cy="320" r="3" fill="#4fc3f7"/>
+    <circle cx="128" cy="384" r="3" fill="#4fc3f7"/>
+    <circle cx="384" cy="128" r="3" fill="#4fc3f7"/>
+    <circle cx="192" cy="320" r="3" fill="#4fc3f7"/>
+    <circle cx="320" cy="384" r="3" fill="#4fc3f7"/>
+  </g>
+  <g transform="translate(256,210)">
+    <polygon points="-12,-100 42,-100 10,-15 58,-15 -22,100 -2,10 -48,10"
+             fill="#00e676" opacity="0.9"/>
+    <polygon points="-12,-100 42,-100 10,-15 58,-15 -22,100 -2,10 -48,10"
+             fill="none" stroke="#69f0ae" stroke-width="2" opacity="0.5"/>
+  </g>
+  <g transform="translate(256,200)" opacity="0.25">
+    <circle cx="0" cy="0" r="110" fill="none" stroke="#00e676" stroke-width="1.5" stroke-dasharray="8,12"/>
+    <circle cx="0" cy="0" r="130" fill="none" stroke="#00e676" stroke-width="1" stroke-dasharray="4,16"/>
+  </g>
+  <text x="256" y="370" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="60" font-weight="700" fill="#ffffff" letter-spacing="8">YKC</text>
+  <text x="256" y="410" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="20" font-weight="400" fill="#4fc3f7" letter-spacing="4" opacity="0.8">PROTOCOL PARSER</text>
+  <g transform="translate(256,455)" opacity="0.5">
+    <text text-anchor="middle" font-family="'Courier New',monospace"
+          font-size="13" fill="#4fc3f7" letter-spacing="2">68 40 FB 00 00 13</text>
+  </g>
+</svg>

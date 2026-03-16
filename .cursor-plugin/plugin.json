@@ -6,6 +6,7 @@
     "name": "sunhorse"
   },
   "license": "MIT",
+  "logo": "assets/logo.svg",
   "keywords": [
     "ev-charging",
     "ykc",

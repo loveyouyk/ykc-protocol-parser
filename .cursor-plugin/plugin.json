@@ -1,0 +1,20 @@
+{
+  "name": "ykc-protocol-parser",
+  "version": "1.0.0",
+  "description": "Parse YunKuaiChong (云快充) EV charging protocol V1.6 hex messages into structured field-level tables with business descriptions. Supports 50+ frame types with deterministic Python script parsing.",
+  "author": {
+    "name": "sunhorse"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ev-charging",
+    "ykc",
+    "yunKuaiChong",
+    "云快充",
+    "protocol-parser",
+    "iot",
+    "charging-pile",
+    "hex-decoder",
+    "tcp-protocol"
+  ]
+}
